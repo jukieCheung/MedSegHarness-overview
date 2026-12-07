@@ -1,0 +1,17 @@
+{
+  "purpose": "Public overview and geometric synthetic browser demonstration only",
+  "files": {
+    "README.md": "edd519bf973d52001d3b4eedf679d084c75549dede249e9b54afa9f166eb9f55",
+    "docs/.nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "docs/NOTICE.md": "8a8a6e454d1aecfb73b66e5a26fdc6890df5cf5b46d062c1c7cfbd6526c72776",
+    "docs/assets/InstrumentSerif-Italic.ttf": "08939b8bdf534afec24ae0ef5e03f948940cd9a8fe08e7fecbad040e62327385",
+    "docs/assets/Manrope-Variable.ttf": "3ae11c49db0455a3cc33e37d380f20fdb8c7f8b41dc07625c177e3d87a9d6ae6",
+    "docs/assets/instrumentserif-OFL.txt": "129ed7618959716959f2941fdd5b49e0ad6e6c1d78726761786a00253d865521",
+    "docs/assets/manrope-OFL.txt": "58172e0c0fac2cda8a37b348164bb55e44b0e69051e557e92b1d3f6910141f7b",
+    "docs/assets/template-LICENSE.txt": "c15ca41f536519d88b26e0fd4d552445ab384de66eb03001a4f8a2d6588a6fe2",
+    "docs/demo.js": "b9ac3c5f884bfca3cee7b301333e7149d3e40fd907119ba31a94a59061bca8ec",
+    "docs/index.html": "4f90faf1dc173fd73a59b53f193dff6f0eab69b3081ebf0e6db912fe1ac2ab8e",
+    "docs/style.css": "e6a90f961a77c1d8adba0a974722b8a94bbd1f452e835dd6de0c3dc20f8a123f"
+  },
+  "content": "No patient imagery, model outputs, experiment records, performance statistics, private deployment files, credentials, manuscript or research implementation."
+}
