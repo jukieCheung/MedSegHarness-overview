@@ -1,6 +1,15 @@
 # MedSegHarness
 
-[Explore four cardiac MRI examples](https://jukiecheung.github.io/MedSegHarness-overview/)
+**A Harness for Direct and Interactive Cardiac Segmentation with Slice and Phase Context**
+
+[Code](https://github.com/jukieCheung/MedSegHarness) · [arXiv](https://arxiv.org/abs/2612.09594) · [PDF](https://arxiv.org/pdf/2612.09594) · [Explore four cardiac MRI examples](https://jukiecheung.github.io/MedSegHarness-overview/)
+
+Tongxu Zhang<sup>1,2,3,*</sup>, Peng Wang<sup>1,2,*</sup>, Songze Zhang<sup>1,2</sup>, Jingyi Lyu<sup>1,2</sup>, Caizhi Liao<sup>3</sup>, Hongjian Shi<sup>1</sup>
+
+<sup>1</sup> Guangdong Provincial Key Laboratory of Interdisciplinary Research and Application for Data Science, Beijing Normal-Hong Kong Baptist University<br>
+<sup>2</sup> Hong Kong Baptist University<br>
+<sup>3</sup> Shenzhen University of Advanced Technology<br>
+<sup>*</sup> Equal contribution
 
 We introduce MedSegHarness to let a vision–language model use related views of cardiac anatomy while drawing or editing a boundary on a fixed target slice.
 

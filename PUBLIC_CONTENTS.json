@@ -1,8 +1,8 @@
 {
-  "purpose": "MedSegHarness overview and four illustrated ACDC examples for noncommercial research.",
+  "purpose": "MedSegHarness paper title, authors, affiliations, links to arXiv and the code repository, and four illustrated ACDC examples for noncommercial research.",
   "content": "Display images, browser controls, four targets with 100 rounded target-level scores and 89 interactive mask versions, attribution, font and template licenses. No raw volumes, native mask files, source coordinates, full-cohort scores, private logs, model weights or research implementation.",
   "files": {
-    "README.md": "0a4f7ce3f4fe89f82fe927d364f5e55052935318c208051b2474f7707b175664",
+    "README.md": "9c0812d2a497e2791aca66a49e03b31f237eadba8904a5cef60d46444d1a9647",
     "docs/.nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "docs/NOTICE.md": "f3bb8c2125b1d45d86959638c295020e48b2aeba73c3cbb91e7aae4641abd3bd",
     "docs/assets/InstrumentSerif-Italic.ttf": "08939b8bdf534afec24ae0ef5e03f948940cd9a8fe08e7fecbad040e62327385",
@@ -11,7 +11,7 @@
     "docs/assets/manrope-OFL.txt": "58172e0c0fac2cda8a37b348164bb55e44b0e69051e557e92b1d3f6910141f7b",
     "docs/assets/template-LICENSE.txt": "c15ca41f536519d88b26e0fd4d552445ab384de66eb03001a4f8a2d6588a6fe2",
     "docs/demo.js": "597a49344c9aff63d6d6b3ed7dbbf08ca1e77387cc75248f78d0d686dee939f1",
-    "docs/index.html": "9d745d840882f6e9314632576d0cd9ecd725bed3f0cfd78b62a5618bef2cc985",
-    "docs/style.css": "db39051618de228835c34828bb96e50176c172f30b8feb9874fa09de61a79789"
+    "docs/index.html": "f9ea78839b102afe4bd8811aadbc0bc966dbd8893ed7001b6d55971e432d9f25",
+    "docs/style.css": "fe48da625d5542efdb08953077277f13e29da17556a7d05f686d3ae42703a28c"
   }
 }
