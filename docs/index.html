@@ -16,7 +16,17 @@
     <meta name="citation_pdf_url" content="https://arxiv.org/pdf/2612.09594">
     <meta name="description" content="Explore direct contours and interactive MedSAM2 predictions on four ACDC cardiac MRI targets. Compare observations, prompts and submitted masks.">
     <meta name="referrer" content="no-referrer">
-    <meta name="robots" content="noimageindex,max-image-preview:none"><meta property="og:type" content="website"><meta property="og:title" content="MedSegHarness"><meta property="og:description" content="Explore direct contours and interactive MedSAM2 predictions on four ACDC cardiac MRI targets. Compare observations, prompts and submitted masks."><meta property="og:url" content="https://jukiecheung.github.io/MedSegHarness-overview/"><link rel="canonical" href="https://jukiecheung.github.io/MedSegHarness-overview/"><link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIGNsYXNzPSJtYXJrIiB3aWR0aD0iODAiIGhlaWdodD0iODAiIHZpZXdCb3g9IjAgMCA4MCA4MCIgYXJpYS1oaWRkZW49InRydWUiPjxnIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS13aWR0aD0iMi44Ij48cGF0aCBkPSJNNCA0OSA0MCAzMiA3NiA0OSA0MCA2N1oiIGZpbGw9IiNlZmY0ZjIiIHN0cm9rZT0iIzEwMzQzOCIvPjxwYXRoIGQ9Ik00IDM4IDQwIDIxIDc2IDM4IDQwIDU2WiIgZmlsbD0iIzUzZDBiOSIgc3Ryb2tlPSIjMTAzNDM4Ii8+PHBhdGggZD0iTTQgMjcgNDAgMTAgNzYgMjcgNDAgNDVaIiBmaWxsPSIjZmNmZmZlIiBzdHJva2U9IiMxMDM0MzgiLz48ZWxsaXBzZSBjeD0iNDAiIGN5PSIyNy41IiByeD0iMTMiIHJ5PSI2LjYiIGZpbGw9IiMwZTg3NzgiIHN0cm9rZT0ibm9uZSIvPjwvZz48L3N2Zz4="><link rel="stylesheet" href="style.css?v=fe48da625d55" integrity="sha256-/kjaYl1VQu/bCJUwdyd/E+KdoXVWp9BfaG065CcDoow="></head>
+    <meta property="og:image" content="https://jukiecheung.github.io/MedSegHarness-overview/assets/msh-share.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:alt" content="MedSegHarness. A schematic of a target cardiac MRI slice, a central crop and the same slice at the other cardiac phase.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="MedSegHarness · Can two more views help AI trace a ventricle?">
+<meta name="twitter:description" content="See how a close-up and the other cardiac phase change an AI-drawn contour on the same MRI slice. Explore four cardiac MRI examples and run the offline demo.">
+<meta name="twitter:image" content="https://jukiecheung.github.io/MedSegHarness-overview/assets/msh-share.png">
+<meta name="twitter:image:alt" content="Schematic of the three views used to trace the left ventricular cavity.">
+    <meta name="robots" content="noimageindex,max-image-preview:none"><meta property="og:type" content="website"><meta property="og:title" content="MedSegHarness · Can two more views help AI trace a ventricle?"><meta property="og:description" content="Explore direct contours and interactive MedSAM2 predictions on four ACDC cardiac MRI targets. Compare observations, prompts and submitted masks."><meta property="og:url" content="https://jukiecheung.github.io/MedSegHarness-overview/"><link rel="canonical" href="https://jukiecheung.github.io/MedSegHarness-overview/"><link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIGNsYXNzPSJtYXJrIiB3aWR0aD0iODAiIGhlaWdodD0iODAiIHZpZXdCb3g9IjAgMCA4MCA4MCIgYXJpYS1oaWRkZW49InRydWUiPjxnIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS13aWR0aD0iMi44Ij48cGF0aCBkPSJNNCA0OSA0MCAzMiA3NiA0OSA0MCA2N1oiIGZpbGw9IiNlZmY0ZjIiIHN0cm9rZT0iIzEwMzQzOCIvPjxwYXRoIGQ9Ik00IDM4IDQwIDIxIDc2IDM4IDQwIDU2WiIgZmlsbD0iIzUzZDBiOSIgc3Ryb2tlPSIjMTAzNDM4Ii8+PHBhdGggZD0iTTQgMjcgNDAgMTAgNzYgMjcgNDAgNDVaIiBmaWxsPSIjZmNmZmZlIiBzdHJva2U9IiMxMDM0MzgiLz48ZWxsaXBzZSBjeD0iNDAiIGN5PSIyNy41IiByeD0iMTMiIHJ5PSI2LjYiIGZpbGw9IiMwZTg3NzgiIHN0cm9rZT0ibm9uZSIvPjwvZz48L3N2Zz4="><link rel="stylesheet" href="style.css?v=fe48da625d55" integrity="sha256-/kjaYl1VQu/bCJUwdyd/E+KdoXVWp9BfaG065CcDoow="></head>
   <body>
     <a class="skip" href="#demo">Skip to the demonstration</a>
     <section class="hero" id="top" aria-labelledby="project-title">
@@ -50,6 +60,7 @@
       </div>
     </section>
     <main>
+      <div aria-hidden="true"><div id="case-A"></div><div id="case-B"></div><div id="case-C"></div><div id="case-D"></div></div>
       <section class="hero" id="demo" aria-label="ACDC segmentation examples">
         <div class="container is-max-desktop">
           <div class="hero-body">
@@ -105,7 +116,7 @@
 </div><div class="insight" aria-live="polite" aria-atomic="true">
    <span id="delta" class="score-change"></span><p id="reading"></p>
 </div><p class="context-note">The original target stays fixed. Expert contours and Dice were added after inference.</p>
-<nav class="section-links" aria-label="More about the cases"><a href="#tasks" class="about-link">Two tasks</a><a href="#scores" class="about-link">Case scores</a><a href="#abstract" class="about-link">ACDC data and credits</a></nav>
+<nav class="section-links" aria-label="More about the cases"><a href="start/" class="about-link">Quick introduction</a><a href="#tasks" class="about-link">Two tasks</a><a href="#scores" class="about-link">Case scores</a><a class="about-link" href="https://github.com/jukieCheung/MedSegHarness#run-the-harness" target="_blank" rel="noopener noreferrer">Run the offline demo ↗</a><a href="#abstract" class="about-link">ACDC data and credits</a></nav>
           </div>
         </div>
       </section>
@@ -142,7 +153,7 @@
     <div class="score-block">
       <h3>Interactive prompting</h3>
       <table id="interactive-grid" aria-label="Interactive Dice on the selected case"></table>
-      <p>Target, fixed and active denote three observation policies with the same MedSAM2 decoder. MedSAM-Agent uses its released policy on the target image.</p>
+      <p>The three MSH policies share MedSAM2. Even with the target alone, an MSH controller can inspect feedback and select an earlier mask. The released MedSAM-Agent uses its own stopping rule and submits its last mask.</p>
     </div>
   </div>
   <p class="score-foot" id="score-legend"></p>
